@@ -1,0 +1,43 @@
+{
+  "name": "@weedcommerce/smoke-ai-mcp",
+  "version": "1.0.0",
+  "description": "Smoke AI MCP Server — the cannabis industry's first purpose-built Model Context Protocol server. 17 tools covering strains, dispensaries, products, terpenes, cultivation, and medical conditions. 9,500+ real strains. Live dispensary menus.",
+  "main": "index.js",
+  "bin": {
+    "smoke-ai-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cannabis",
+    "dispensary",
+    "marijuana",
+    "weed",
+    "strain",
+    "ai",
+    "budtender",
+    "smoke-ai",
+    "weedcommerce",
+    "claude",
+    "anthropic"
+  ],
+  "author": "Weedcommerce <austin@weedcommerce.co>",
+  "license": "MIT",
+  "homepage": "https://smokeai.chat",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/weedcommerce/smoke-ai-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/weedcommerce/smoke-ai-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
