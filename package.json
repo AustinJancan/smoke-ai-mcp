@@ -1,13 +1,19 @@
 {
   "name": "@weedcommerce/smoke-ai-mcp",
-  "version": "1.0.0",
-  "description": "Smoke AI MCP Server — the cannabis industry's first purpose-built Model Context Protocol server. 17 tools covering strains, dispensaries, products, terpenes, cultivation, and medical conditions. 9,500+ real strains. Live dispensary menus.",
+  "version": "1.1.0",
+  "description": "Smoke AI MCP Server — cannabis intelligence for Model Context Protocol clients. 17 tools covering strains, dispensaries, products, terpenes, cultivation, and compliance. 9,500+ real strains. Live dispensary menus. For adults 21+ only. Informational purposes only — not medical advice.",
   "main": "index.js",
   "bin": {
     "smoke-ai-mcp": "./index.js"
   },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "test": "node --test"
   },
   "keywords": [
     "mcp",
@@ -26,16 +32,17 @@
   ],
   "author": "Weedcommerce <austin@weedcommerce.co>",
   "license": "MIT",
-  "homepage": "https://smokeai.chat",
+  "homepage": "https://github.com/AustinJancan/smoke-ai-mcp#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/weedcommerce/smoke-ai-mcp"
+    "url": "git+https://github.com/AustinJancan/smoke-ai-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/weedcommerce/smoke-ai-mcp/issues"
+    "url": "https://github.com/AustinJancan/smoke-ai-mcp/issues"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0"
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.0 || ^4.0.0"
   },
   "engines": {
     "node": ">=18.0.0"
